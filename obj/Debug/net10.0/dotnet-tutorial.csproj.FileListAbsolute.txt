@@ -1,0 +1,14 @@
+C:\Users\Tihti\dotnet-tutorial\bin\Debug\net10.0\dotnet-tutorial.exe
+C:\Users\Tihti\dotnet-tutorial\bin\Debug\net10.0\dotnet-tutorial.deps.json
+C:\Users\Tihti\dotnet-tutorial\bin\Debug\net10.0\dotnet-tutorial.runtimeconfig.json
+C:\Users\Tihti\dotnet-tutorial\bin\Debug\net10.0\dotnet-tutorial.dll
+C:\Users\Tihti\dotnet-tutorial\bin\Debug\net10.0\dotnet-tutorial.pdb
+C:\Users\Tihti\dotnet-tutorial\obj\Debug\net10.0\dotnet-tutorial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tihti\dotnet-tutorial\obj\Debug\net10.0\dotnet-tutorial.AssemblyInfoInputs.cache
+C:\Users\Tihti\dotnet-tutorial\obj\Debug\net10.0\dotnet-tutorial.AssemblyInfo.cs
+C:\Users\Tihti\dotnet-tutorial\obj\Debug\net10.0\dotnet-tutorial.csproj.CoreCompileInputs.cache
+C:\Users\Tihti\dotnet-tutorial\obj\Debug\net10.0\dotnet-tutorial.dll
+C:\Users\Tihti\dotnet-tutorial\obj\Debug\net10.0\refint\dotnet-tutorial.dll
+C:\Users\Tihti\dotnet-tutorial\obj\Debug\net10.0\dotnet-tutorial.pdb
+C:\Users\Tihti\dotnet-tutorial\obj\Debug\net10.0\dotnet-tutorial.genruntimeconfig.cache
+C:\Users\Tihti\dotnet-tutorial\obj\Debug\net10.0\ref\dotnet-tutorial.dll
